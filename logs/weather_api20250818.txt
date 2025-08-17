@@ -1,0 +1,169 @@
+2025-08-18 07:20:06.020 +08:00 [INF] Starting Weather API application
+2025-08-18 07:20:06.266 +08:00 [INF] Now listening on: http://localhost:5237
+2025-08-18 07:20:06.271 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-08-18 07:20:06.273 +08:00 [INF] Hosting environment: Development
+2025-08-18 07:20:06.273 +08:00 [INF] Content root path: C:\Àmadeo-task\simplevia\Weather\WeatherAPI\WebApplication1
+2025-08-18 07:20:25.169 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5237/ - null null
+2025-08-18 07:20:25.767 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-08-18 07:20:25.785 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5237/ - 404 0 null 620.4954ms
+2025-08-18 07:20:26.060 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5237/, Response status code: 404
+2025-08-18 07:20:29.335 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5237/swagger - null null
+2025-08-18 07:20:30.316 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5237/swagger - 301 0 null 980.0723ms
+2025-08-18 07:20:30.754 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5237/swagger/index.html - null null
+2025-08-18 07:20:30.956 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5237/swagger/index.html - 200 null text/html;charset=utf-8 201.3568ms
+2025-08-18 07:20:30.994 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5237/swagger/swagger-ui-bundle.js - null null
+2025-08-18 07:20:30.995 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5237/swagger/swagger-ui-standalone-preset.js - null null
+2025-08-18 07:20:30.995 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5237/swagger/swagger-ui.css - null null
+2025-08-18 07:20:31.430 +08:00 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2025-08-18 07:20:31.562 +08:00 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2025-08-18 07:20:31.572 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5237/swagger/swagger-ui.css - 200 152034 text/css 576.8886ms
+2025-08-18 07:20:31.572 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5237/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 576.9105ms
+2025-08-18 07:20:31.761 +08:00 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2025-08-18 07:20:31.764 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5237/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 769.8788ms
+2025-08-18 07:20:31.961 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5237/swagger/v1/swagger.json - null null
+2025-08-18 07:20:31.999 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5237/swagger/favicon-32x32.png - null null
+2025-08-18 07:20:32.429 +08:00 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2025-08-18 07:20:32.432 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5237/swagger/favicon-32x32.png - 200 628 image/png 432.3342ms
+2025-08-18 07:20:32.553 +08:00 [ERR] An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Ambiguous HTTP method for action - WebApplication1.Controllers.WeatherController.Error (WebApplication1). Actions require an explicit HttpMethod binding for Swagger/OpenAPI 3.0
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperations(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePaths(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerDocumentWithoutFilters(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-08-18 07:20:32.607 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5237/swagger/v1/swagger.json - 500 null text/plain; charset=utf-8 645.898ms
+2025-08-18 07:20:40.248 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5237/swagger/index.html - null null
+2025-08-18 07:20:40.298 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5237/swagger/index.html - 200 null text/html;charset=utf-8 50.3327ms
+2025-08-18 07:20:40.585 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5237/swagger/v1/swagger.json - null null
+2025-08-18 07:20:40.613 +08:00 [ERR] An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Ambiguous HTTP method for action - WebApplication1.Controllers.WeatherController.Error (WebApplication1). Actions require an explicit HttpMethod binding for Swagger/OpenAPI 3.0
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperations(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePaths(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerDocumentWithoutFilters(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-08-18 07:20:40.844 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5237/swagger/v1/swagger.json - 500 null text/plain; charset=utf-8 259.8081ms
+2025-08-18 07:21:51.441 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5237/swagger/v1/swagger.json - null null
+2025-08-18 07:21:51.452 +08:00 [ERR] An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Ambiguous HTTP method for action - WebApplication1.Controllers.WeatherController.Error (WebApplication1). Actions require an explicit HttpMethod binding for Swagger/OpenAPI 3.0
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperations(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePaths(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerDocumentWithoutFilters(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-08-18 07:21:51.459 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5237/swagger/v1/swagger.json - 500 null text/plain; charset=utf-8 17.9668ms
+2025-08-18 07:21:55.684 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5237/swagger/v1/swagger.json - null null
+2025-08-18 07:21:55.702 +08:00 [ERR] An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Ambiguous HTTP method for action - WebApplication1.Controllers.WeatherController.Error (WebApplication1). Actions require an explicit HttpMethod binding for Swagger/OpenAPI 3.0
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperations(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePaths(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerDocumentWithoutFilters(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-08-18 07:21:55.706 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5237/swagger/v1/swagger.json - 500 null text/plain; charset=utf-8 21.9703ms
+2025-08-18 07:24:07.952 +08:00 [INF] Application is shutting down...
+2025-08-18 07:24:32.331 +08:00 [INF] Starting Weather API application
+2025-08-18 07:24:32.565 +08:00 [INF] Now listening on: http://localhost:5237
+2025-08-18 07:24:32.576 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-08-18 07:24:32.583 +08:00 [INF] Hosting environment: Development
+2025-08-18 07:24:32.586 +08:00 [INF] Content root path: C:\Àmadeo-task\simplevia\Weather\WeatherAPI\WebApplication1
+2025-08-18 07:24:38.067 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5237/swagger/v1/swagger.json - null null
+2025-08-18 07:24:38.242 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5237/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 173.8571ms
+2025-08-18 07:24:46.091 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5237/swagger/v1/swagger.json - null null
+2025-08-18 07:24:46.097 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5237/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 6.8049ms
+2025-08-18 07:24:51.619 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5237/swagger/v1/swagger.json - null null
+2025-08-18 07:24:51.627 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5237/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 7.9098ms
+2025-08-18 07:24:56.665 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5237/swagger/index.html - null null
+2025-08-18 07:24:56.737 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5237/swagger/index.html - 200 null text/html;charset=utf-8 72.0484ms
+2025-08-18 07:25:15.570 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5237/swagger/index.html - null null
+2025-08-18 07:25:15.572 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5237/swagger/index.html - 200 null text/html;charset=utf-8 2.5806ms
+2025-08-18 07:25:15.861 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5237/swagger/v1/swagger.json - null null
+2025-08-18 07:25:15.865 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5237/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 4.2801ms
+2025-08-18 07:25:29.824 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5237/api/Weather/json/london - null null
+2025-08-18 07:25:29.840 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-08-18 07:25:29.914 +08:00 [INF] Executing endpoint 'WebApplication1.Controllers.WeatherController.GetWeatherJson (WebApplication1)'
+2025-08-18 07:25:30.050 +08:00 [INF] Route matched with {action = "GetWeatherJson", controller = "Weather"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetWeatherJson(System.String) on controller WebApplication1.Controllers.WeatherController (WebApplication1).
+2025-08-18 07:25:30.132 +08:00 [INF] Requesting weather data in JSON format for city: london
+2025-08-18 07:25:30.148 +08:00 [INF] Start processing HTTP request GET https://api.openweathermap.org/data/2.5/weather?q=london&appid=bd5e378503939ddaee76f12ad7a97608&units=metric
+2025-08-18 07:25:30.153 +08:00 [INF] Sending HTTP request GET https://api.openweathermap.org/data/2.5/weather?q=london&appid=bd5e378503939ddaee76f12ad7a97608&units=metric
+2025-08-18 07:25:30.598 +08:00 [INF] Received HTTP response headers after 437.2069ms - 429
+2025-08-18 07:25:30.604 +08:00 [INF] End processing HTTP request after 463.1097ms - 429
+2025-08-18 07:25:30.613 +08:00 [ERR] HTTP request failed for city london. Status: "TooManyRequests", Content: {"cod":429, "message": "Your account is temporary blocked due to exceeding of requests limitation of your subscription type. Please choose the proper subscription https://openweathermap.org/price"}
+2025-08-18 07:25:30.621 +08:00 [ERR] Error fetching JSON weather data for city: london
+WebApplication1.Utils.ApiException: API rate limit exceeded
+   at WebApplication1.Services.WeatherService.ValidateHttpResponseAsync(HttpResponseMessage response, String cityName) in C:\Àmadeo-task\simplevia\Weather\WeatherAPI\WebApplication1\Services\WeatherService.cs:line 142
+   at WebApplication1.Services.WeatherService.GetWeatherJsonAsync(String cityName) in C:\Àmadeo-task\simplevia\Weather\WeatherAPI\WebApplication1\Services\WeatherService.cs:line 43
+2025-08-18 07:25:30.712 +08:00 [WRN] API exception occurred for city london: API rate limit exceeded
+2025-08-18 07:25:30.784 +08:00 [INF] Executing ObjectResult, writing value of type 'WebApplication1.Utils.ApiResponse+ErrorResponse'.
+2025-08-18 07:25:30.835 +08:00 [INF] Executed action WebApplication1.Controllers.WeatherController.GetWeatherJson (WebApplication1) in 775.0752ms
+2025-08-18 07:25:30.843 +08:00 [INF] Executed endpoint 'WebApplication1.Controllers.WeatherController.GetWeatherJson (WebApplication1)'
+2025-08-18 07:25:30.849 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5237/api/Weather/json/london - 429 null application/json; charset=utf-8 1024.7855ms
+2025-08-18 07:26:02.112 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5237/api/Weather/xml/London - null null
+2025-08-18 07:26:02.152 +08:00 [INF] Executing endpoint 'WebApplication1.Controllers.WeatherController.GetWeatherXml (WebApplication1)'
+2025-08-18 07:26:02.186 +08:00 [INF] Route matched with {action = "GetWeatherXml", controller = "Weather"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetWeatherXml(System.String) on controller WebApplication1.Controllers.WeatherController (WebApplication1).
+2025-08-18 07:26:02.199 +08:00 [INF] Requesting weather data in XML format for city: London
+2025-08-18 07:26:02.273 +08:00 [INF] Start processing HTTP request GET https://api.openweathermap.org/data/2.5/weather?q=London&mode=xml&appid=bd5e378503939ddaee76f12ad7a97608&units=metric
+2025-08-18 07:26:02.278 +08:00 [INF] Sending HTTP request GET https://api.openweathermap.org/data/2.5/weather?q=London&mode=xml&appid=bd5e378503939ddaee76f12ad7a97608&units=metric
+2025-08-18 07:26:02.323 +08:00 [INF] Received HTTP response headers after 42.3533ms - 429
+2025-08-18 07:26:02.328 +08:00 [INF] End processing HTTP request after 54.4829ms - 429
+2025-08-18 07:26:02.332 +08:00 [ERR] HTTP request failed for city London. Status: "TooManyRequests", Content: {"cod":429, "message": "Your account is temporary blocked due to exceeding of requests limitation of your subscription type. Please choose the proper subscription https://openweathermap.org/price"}
+2025-08-18 07:26:02.341 +08:00 [ERR] Error fetching XML weather data for city: London
+WebApplication1.Utils.ApiException: API rate limit exceeded
+   at WebApplication1.Services.WeatherService.ValidateHttpResponseAsync(HttpResponseMessage response, String cityName) in C:\Àmadeo-task\simplevia\Weather\WeatherAPI\WebApplication1\Services\WeatherService.cs:line 142
+   at WebApplication1.Services.WeatherService.GetWeatherXmlAsync(String cityName) in C:\Àmadeo-task\simplevia\Weather\WeatherAPI\WebApplication1\Services\WeatherService.cs:line 78
+2025-08-18 07:26:02.347 +08:00 [WRN] API exception occurred for city London: API rate limit exceeded
+2025-08-18 07:26:02.452 +08:00 [INF] Executing ObjectResult, writing value of type 'WebApplication1.Utils.ApiResponse+ErrorResponse'.
+2025-08-18 07:26:02.455 +08:00 [INF] Executed action WebApplication1.Controllers.WeatherController.GetWeatherXml (WebApplication1) in 265.0384ms
+2025-08-18 07:26:02.489 +08:00 [INF] Executed endpoint 'WebApplication1.Controllers.WeatherController.GetWeatherXml (WebApplication1)'
+2025-08-18 07:26:02.493 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5237/api/Weather/xml/London - 429 null application/json; charset=utf-8 378.6644ms
+2025-08-18 07:28:53.557 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5237/WeatherForecast - null null
+2025-08-18 07:28:53.563 +08:00 [INF] Executing endpoint 'WebApplication1.Controllers.WeatherForecastController.Get (WebApplication1)'
+2025-08-18 07:28:53.583 +08:00 [INF] Route matched with {action = "Get", controller = "WeatherForecast"}. Executing controller action with signature System.Collections.Generic.IEnumerable`1[WebApplication1.WeatherForecast] Get() on controller WebApplication1.Controllers.WeatherForecastController (WebApplication1).
+2025-08-18 07:28:53.597 +08:00 [INF] Executing ObjectResult, writing value of type 'WebApplication1.WeatherForecast[]'.
+2025-08-18 07:28:53.632 +08:00 [INF] Executed action WebApplication1.Controllers.WeatherForecastController.Get (WebApplication1) in 37.3487ms
+2025-08-18 07:28:53.635 +08:00 [INF] Executed endpoint 'WebApplication1.Controllers.WeatherForecastController.Get (WebApplication1)'
+2025-08-18 07:28:53.643 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5237/WeatherForecast - 200 null application/json; charset=utf-8 86.0922ms
+2025-08-18 07:30:03.708 +08:00 [INF] Application is shutting down...
+2025-08-18 07:30:16.439 +08:00 [INF] Starting Weather API application
+2025-08-18 07:30:16.765 +08:00 [INF] Now listening on: http://localhost:5237
+2025-08-18 07:30:16.771 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-08-18 07:30:16.774 +08:00 [INF] Hosting environment: Development
+2025-08-18 07:30:16.776 +08:00 [INF] Content root path: C:\Àmadeo-task\simplevia\Weather\WeatherAPI\WebApplication1
+2025-08-18 07:30:22.485 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5237/swagger/index.html - null null
+2025-08-18 07:30:22.663 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5237/swagger/index.html - 200 null text/html;charset=utf-8 178.3946ms
+2025-08-18 07:30:22.890 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5237/swagger/v1/swagger.json - null null
+2025-08-18 07:30:22.984 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5237/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 94.4183ms
+2025-08-18 07:32:01.647 +08:00 [INF] Application is shutting down...
+2025-08-18 07:37:16.187 +08:00 [INF] Starting Weather API application
+2025-08-18 07:37:16.395 +08:00 [INF] Now listening on: http://localhost:5237
+2025-08-18 07:37:16.402 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-08-18 07:37:16.403 +08:00 [INF] Hosting environment: Development
+2025-08-18 07:37:16.404 +08:00 [INF] Content root path: C:\Àmadeo-task\simplevia\Weather\WeatherAPI\WebApplication1
+2025-08-18 07:37:24.514 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5237/api/Weather/json/London - null null
+2025-08-18 07:37:24.555 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-08-18 07:37:24.559 +08:00 [INF] Executing endpoint 'WebApplication1.Controllers.WeatherController.GetWeatherJson (WebApplication1)'
+2025-08-18 07:37:24.580 +08:00 [INF] Route matched with {action = "GetWeatherJson", controller = "Weather"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetWeatherJson(System.String) on controller WebApplication1.Controllers.WeatherController (WebApplication1).
+2025-08-18 07:37:24.601 +08:00 [INF] Requesting weather data in JSON format for city: London
+2025-08-18 07:37:24.607 +08:00 [INF] Start processing HTTP request GET https://api.openweathermap.org/data/2.5/weather?q=London&appid=bd5e378503939ddaee76f12ad7a97608&units=metric
+2025-08-18 07:37:24.608 +08:00 [INF] Sending HTTP request GET https://api.openweathermap.org/data/2.5/weather?q=London&appid=bd5e378503939ddaee76f12ad7a97608&units=metric
+2025-08-18 07:37:25.067 +08:00 [INF] Received HTTP response headers after 454.5643ms - 429
+2025-08-18 07:37:25.079 +08:00 [INF] End processing HTTP request after 474.7017ms - 429
+2025-08-18 07:37:25.093 +08:00 [ERR] HTTP request failed for city London. Status: "TooManyRequests", Content: {"cod":429, "message": "Your account is temporary blocked due to exceeding of requests limitation of your subscription type. Please choose the proper subscription https://openweathermap.org/price"}
+2025-08-18 07:37:25.103 +08:00 [ERR] Error fetching JSON weather data for city: London
+WebApplication1.Utils.ApiException: API rate limit exceeded
+   at WebApplication1.Services.WeatherService.ValidateHttpResponseAsync(HttpResponseMessage response, String cityName) in C:\Àmadeo-task\simplevia\Weather\WeatherAPI\WebApplication1\Services\WeatherService.cs:line 142
+   at WebApplication1.Services.WeatherService.GetWeatherJsonAsync(String cityName) in C:\Àmadeo-task\simplevia\Weather\WeatherAPI\WebApplication1\Services\WeatherService.cs:line 43
+2025-08-18 07:37:25.137 +08:00 [WRN] API exception occurred for city London: API rate limit exceeded
+2025-08-18 07:37:25.185 +08:00 [INF] Executing ObjectResult, writing value of type 'WebApplication1.Utils.ApiResponse+ErrorResponse'.
+2025-08-18 07:37:25.213 +08:00 [INF] Executed action WebApplication1.Controllers.WeatherController.GetWeatherJson (WebApplication1) in 626.839ms
+2025-08-18 07:37:25.215 +08:00 [INF] Executed endpoint 'WebApplication1.Controllers.WeatherController.GetWeatherJson (WebApplication1)'
+2025-08-18 07:37:25.219 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5237/api/Weather/json/London - 429 null application/json; charset=utf-8 709.2697ms
+2025-08-18 07:40:03.766 +08:00 [INF] Application is shutting down...

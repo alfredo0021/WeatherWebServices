@@ -1,0 +1,16 @@
+2025-08-17 12:19:19.379 +08:00 [ERR] Exception details: Type=System.InvalidOperationException, Message=There was an error reflecting type 'WebApplication1.Models.WeatherXmlResponse'., StackTrace=   at System.Xml.Serialization.XmlReflectionImporter.ImportTypeMapping(TypeModel model, String ns, ImportContext context, String dataType, XmlAttributes a, Boolean repeats, Boolean openModel, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportElement(TypeModel model, XmlRootAttribute root, String defaultNamespace, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportTypeMapping(Type type, XmlRootAttribute root, String defaultNamespace)
+   at System.Xml.Serialization.XmlSerializer..ctor(Type type, String defaultNamespace)
+   at WebApplication1.Services.WeatherService.GetWeatherXmlAsync(String cityName) in C:\Àmadeo-task\simplevia\Weather\WeatherAPI\WebApplication1\Services\WeatherService.cs:line 83
+   at WebApplication1.Controllers.WeatherController.GetWeatherXml(String cityName) in C:\Àmadeo-task\simplevia\Weather\WeatherAPI\WebApplication1\Controllers\WeatherController.cs:line 68, Source=System.Private.Xml
+2025-08-17 12:19:19.387 +08:00 [ERR] Request URL: http://localhost:5237/api/weather/xml/London
+2025-08-17 12:19:19.389 +08:00 [ERR] Error response sent - StatusCode: 500, Error: There was an error reflecting type 'WebApplication1.Models.WeatherXmlResponse'.
+2025-08-17 12:21:20.967 +08:00 [ERR] Exception details: Type=System.InvalidOperationException, Message=Failed to parse XML response: There was an error reflecting type 'WebApplication1.Models.WeatherXmlResponse'., StackTrace=   at WebApplication1.Services.WeatherService.GetWeatherXmlAsync(String cityName) in C:\Àmadeo-task\simplevia\Weather\WeatherAPI\WebApplication1\Services\WeatherService.cs:line 101
+   at WebApplication1.Controllers.WeatherController.GetWeatherXml(String cityName) in C:\Àmadeo-task\simplevia\Weather\WeatherAPI\WebApplication1\Controllers\WeatherController.cs:line 68, Source=WebApplication1
+2025-08-17 12:21:20.972 +08:00 [ERR] Request URL: http://localhost:5237/api/weather/xml/London
+2025-08-17 12:21:20.973 +08:00 [ERR] Error response sent - StatusCode: 500, Error: Failed to parse XML response: There was an error reflecting type 'WebApplication1.Models.WeatherXmlResponse'.
+2025-08-17 12:29:09.589 +08:00 [ERR] Exception details: Type=System.InvalidOperationException, Message=Failed to parse XML response: There was an error reflecting type 'WebApplication1.Models.WeatherXmlResponse'., StackTrace=   at WebApplication1.Services.WeatherService.GetWeatherXmlAsync(String cityName) in C:\Àmadeo-task\simplevia\Weather\WeatherAPI\WebApplication1\Services\WeatherService.cs:line 101
+   at WebApplication1.Controllers.WeatherController.GetWeatherXml(String cityName) in C:\Àmadeo-task\simplevia\Weather\WeatherAPI\WebApplication1\Controllers\WeatherController.cs:line 68, Source=WebApplication1
+2025-08-17 12:29:09.597 +08:00 [ERR] Request URL: http://localhost:5237/api/weather/xml/London
+2025-08-17 12:29:09.598 +08:00 [ERR] Error response sent - StatusCode: 500, Error: Failed to parse XML response: There was an error reflecting type 'WebApplication1.Models.WeatherXmlResponse'.

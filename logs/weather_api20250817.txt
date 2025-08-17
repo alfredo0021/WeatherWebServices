@@ -1,0 +1,215 @@
+2025-08-17 12:18:54.267 +08:00 [INF] Starting Weather API application
+2025-08-17 12:18:54.637 +08:00 [INF] Now listening on: http://localhost:5237
+2025-08-17 12:18:54.640 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-08-17 12:18:54.641 +08:00 [INF] Hosting environment: Development
+2025-08-17 12:18:54.641 +08:00 [INF] Content root path: C:\Àmadeo-task\simplevia\Weather\WeatherAPI\WebApplication1
+2025-08-17 12:19:08.278 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5237/api/weather/health - null null
+2025-08-17 12:19:08.324 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-08-17 12:19:08.330 +08:00 [INF] Executing endpoint 'WebApplication1.Controllers.WeatherController.Health (WebApplication1)'
+2025-08-17 12:19:08.349 +08:00 [INF] Route matched with {action = "Health", controller = "Weather"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Health() on controller WebApplication1.Controllers.WeatherController (WebApplication1).
+2025-08-17 12:19:08.392 +08:00 [INF] Executing ObjectResult, writing value of type 'WebApplication1.Utils.ApiResponse+SuccessResponse`1[[<>f__AnonymousType0`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], WebApplication1, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-08-17 12:19:08.435 +08:00 [INF] Executed action WebApplication1.Controllers.WeatherController.Health (WebApplication1) in 81.5976ms
+2025-08-17 12:19:08.441 +08:00 [INF] Executed endpoint 'WebApplication1.Controllers.WeatherController.Health (WebApplication1)'
+2025-08-17 12:19:08.445 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5237/api/weather/health - 200 null application/json; charset=utf-8 173.2975ms
+2025-08-17 12:19:14.284 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5237/api/weather/json/London - null null
+2025-08-17 12:19:14.291 +08:00 [INF] Executing endpoint 'WebApplication1.Controllers.WeatherController.GetWeatherJson (WebApplication1)'
+2025-08-17 12:19:14.301 +08:00 [INF] Route matched with {action = "GetWeatherJson", controller = "Weather"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetWeatherJson(System.String) on controller WebApplication1.Controllers.WeatherController (WebApplication1).
+2025-08-17 12:19:14.316 +08:00 [INF] Requesting weather data in JSON format for city: London
+2025-08-17 12:19:14.324 +08:00 [INF] Start processing HTTP request GET https://api.openweathermap.org/data/2.5/weather?q=London&appid=bd5e378503939ddaee76f12ad7a97608&units=metric
+2025-08-17 12:19:14.326 +08:00 [INF] Sending HTTP request GET https://api.openweathermap.org/data/2.5/weather?q=London&appid=bd5e378503939ddaee76f12ad7a97608&units=metric
+2025-08-17 12:19:14.697 +08:00 [INF] Received HTTP response headers after 368.4245ms - 200
+2025-08-17 12:19:14.699 +08:00 [INF] End processing HTTP request after 377.7634ms - 200
+2025-08-17 12:19:14.733 +08:00 [INF] Successfully retrieved weather data for city: London
+2025-08-17 12:19:14.738 +08:00 [INF] Executing ObjectResult, writing value of type 'WebApplication1.Utils.ApiResponse+SuccessResponse`1[[WebApplication1.Models.WeatherResponse, WebApplication1, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-08-17 12:19:14.757 +08:00 [INF] Executed action WebApplication1.Controllers.WeatherController.GetWeatherJson (WebApplication1) in 453.5438ms
+2025-08-17 12:19:14.761 +08:00 [INF] Executed endpoint 'WebApplication1.Controllers.WeatherController.GetWeatherJson (WebApplication1)'
+2025-08-17 12:19:14.764 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5237/api/weather/json/London - 200 null application/json; charset=utf-8 479.6611ms
+2025-08-17 12:19:19.095 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5237/api/weather/xml/London - null null
+2025-08-17 12:19:19.099 +08:00 [INF] Executing endpoint 'WebApplication1.Controllers.WeatherController.GetWeatherXml (WebApplication1)'
+2025-08-17 12:19:19.102 +08:00 [INF] Route matched with {action = "GetWeatherXml", controller = "Weather"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetWeatherXml(System.String) on controller WebApplication1.Controllers.WeatherController (WebApplication1).
+2025-08-17 12:19:19.112 +08:00 [INF] Requesting weather data in XML format for city: London
+2025-08-17 12:19:19.119 +08:00 [INF] Start processing HTTP request GET https://api.openweathermap.org/data/2.5/weather?q=London&mode=xml&appid=bd5e378503939ddaee76f12ad7a97608&units=metric
+2025-08-17 12:19:19.122 +08:00 [INF] Sending HTTP request GET https://api.openweathermap.org/data/2.5/weather?q=London&mode=xml&appid=bd5e378503939ddaee76f12ad7a97608&units=metric
+2025-08-17 12:19:19.296 +08:00 [INF] Received HTTP response headers after 170.6234ms - 200
+2025-08-17 12:19:19.301 +08:00 [INF] End processing HTTP request after 181.8441ms - 200
+2025-08-17 12:19:19.347 +08:00 [ERR] Error fetching XML weather data for city: London
+System.InvalidOperationException: There was an error reflecting type 'WebApplication1.Models.WeatherXmlResponse'.
+ ---> System.InvalidOperationException: There was an error reflecting property 'City'.
+ ---> System.InvalidOperationException: There was an error reflecting type 'WebApplication1.Models.City'.
+ ---> System.InvalidOperationException: There was an error reflecting property 'Id'.
+ ---> System.InvalidOperationException: Cannot serialize member 'Id' of type System.Nullable`1[System.Int32]. XmlAttribute/XmlText cannot be used to encode complex types.
+   at System.Xml.Serialization.XmlReflectionImporter.ImportAccessorMapping(MemberMapping accessor, FieldModel model, XmlAttributes a, String ns, Type choiceIdentifierType, Boolean rpc, Boolean openModel, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportFieldMapping(StructModel parent, FieldModel model, XmlAttributes a, String ns, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.InitializeStructMembers(StructMapping mapping, StructModel model, Boolean openModel, String typeName, RecursionLimiter limiter)
+   --- End of inner exception stack trace ---
+   at System.Xml.Serialization.XmlReflectionImporter.InitializeStructMembers(StructMapping mapping, StructModel model, Boolean openModel, String typeName, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportStructLikeMapping(StructModel model, String ns, Boolean openModel, XmlAttributes a, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportTypeMapping(TypeModel model, String ns, ImportContext context, String dataType, XmlAttributes a, Boolean repeats, Boolean openModel, RecursionLimiter limiter)
+   --- End of inner exception stack trace ---
+   at System.Xml.Serialization.XmlReflectionImporter.ImportTypeMapping(TypeModel model, String ns, ImportContext context, String dataType, XmlAttributes a, Boolean repeats, Boolean openModel, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportAccessorMapping(MemberMapping accessor, FieldModel model, XmlAttributes a, String ns, Type choiceIdentifierType, Boolean rpc, Boolean openModel, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportFieldMapping(StructModel parent, FieldModel model, XmlAttributes a, String ns, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.InitializeStructMembers(StructMapping mapping, StructModel model, Boolean openModel, String typeName, RecursionLimiter limiter)
+   --- End of inner exception stack trace ---
+   at System.Xml.Serialization.XmlReflectionImporter.InitializeStructMembers(StructMapping mapping, StructModel model, Boolean openModel, String typeName, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportStructLikeMapping(StructModel model, String ns, Boolean openModel, XmlAttributes a, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportTypeMapping(TypeModel model, String ns, ImportContext context, String dataType, XmlAttributes a, Boolean repeats, Boolean openModel, RecursionLimiter limiter)
+   --- End of inner exception stack trace ---
+   at System.Xml.Serialization.XmlReflectionImporter.ImportTypeMapping(TypeModel model, String ns, ImportContext context, String dataType, XmlAttributes a, Boolean repeats, Boolean openModel, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportElement(TypeModel model, XmlRootAttribute root, String defaultNamespace, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportTypeMapping(Type type, XmlRootAttribute root, String defaultNamespace)
+   at System.Xml.Serialization.XmlSerializer..ctor(Type type, String defaultNamespace)
+   at WebApplication1.Services.WeatherService.GetWeatherXmlAsync(String cityName) in C:\Àmadeo-task\simplevia\Weather\WeatherAPI\WebApplication1\Services\WeatherService.cs:line 83
+2025-08-17 12:19:19.366 +08:00 [ERR] Unexpected error occurred while fetching weather data for city: London
+System.InvalidOperationException: There was an error reflecting type 'WebApplication1.Models.WeatherXmlResponse'.
+ ---> System.InvalidOperationException: There was an error reflecting property 'City'.
+ ---> System.InvalidOperationException: There was an error reflecting type 'WebApplication1.Models.City'.
+ ---> System.InvalidOperationException: There was an error reflecting property 'Id'.
+ ---> System.InvalidOperationException: Cannot serialize member 'Id' of type System.Nullable`1[System.Int32]. XmlAttribute/XmlText cannot be used to encode complex types.
+   at System.Xml.Serialization.XmlReflectionImporter.ImportAccessorMapping(MemberMapping accessor, FieldModel model, XmlAttributes a, String ns, Type choiceIdentifierType, Boolean rpc, Boolean openModel, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportFieldMapping(StructModel parent, FieldModel model, XmlAttributes a, String ns, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.InitializeStructMembers(StructMapping mapping, StructModel model, Boolean openModel, String typeName, RecursionLimiter limiter)
+   --- End of inner exception stack trace ---
+   at System.Xml.Serialization.XmlReflectionImporter.InitializeStructMembers(StructMapping mapping, StructModel model, Boolean openModel, String typeName, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportStructLikeMapping(StructModel model, String ns, Boolean openModel, XmlAttributes a, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportTypeMapping(TypeModel model, String ns, ImportContext context, String dataType, XmlAttributes a, Boolean repeats, Boolean openModel, RecursionLimiter limiter)
+   --- End of inner exception stack trace ---
+   at System.Xml.Serialization.XmlReflectionImporter.ImportTypeMapping(TypeModel model, String ns, ImportContext context, String dataType, XmlAttributes a, Boolean repeats, Boolean openModel, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportAccessorMapping(MemberMapping accessor, FieldModel model, XmlAttributes a, String ns, Type choiceIdentifierType, Boolean rpc, Boolean openModel, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportFieldMapping(StructModel parent, FieldModel model, XmlAttributes a, String ns, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.InitializeStructMembers(StructMapping mapping, StructModel model, Boolean openModel, String typeName, RecursionLimiter limiter)
+   --- End of inner exception stack trace ---
+   at System.Xml.Serialization.XmlReflectionImporter.InitializeStructMembers(StructMapping mapping, StructModel model, Boolean openModel, String typeName, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportStructLikeMapping(StructModel model, String ns, Boolean openModel, XmlAttributes a, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportTypeMapping(TypeModel model, String ns, ImportContext context, String dataType, XmlAttributes a, Boolean repeats, Boolean openModel, RecursionLimiter limiter)
+   --- End of inner exception stack trace ---
+   at System.Xml.Serialization.XmlReflectionImporter.ImportTypeMapping(TypeModel model, String ns, ImportContext context, String dataType, XmlAttributes a, Boolean repeats, Boolean openModel, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportElement(TypeModel model, XmlRootAttribute root, String defaultNamespace, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportTypeMapping(Type type, XmlRootAttribute root, String defaultNamespace)
+   at System.Xml.Serialization.XmlSerializer..ctor(Type type, String defaultNamespace)
+   at WebApplication1.Services.WeatherService.GetWeatherXmlAsync(String cityName) in C:\Àmadeo-task\simplevia\Weather\WeatherAPI\WebApplication1\Services\WeatherService.cs:line 83
+   at WebApplication1.Controllers.WeatherController.GetWeatherXml(String cityName) in C:\Àmadeo-task\simplevia\Weather\WeatherAPI\WebApplication1\Controllers\WeatherController.cs:line 68
+2025-08-17 12:19:19.390 +08:00 [INF] Executing ObjectResult, writing value of type 'WebApplication1.Utils.ApiResponse+ErrorResponse'.
+2025-08-17 12:19:19.393 +08:00 [INF] Executed action WebApplication1.Controllers.WeatherController.GetWeatherXml (WebApplication1) in 283.4705ms
+2025-08-17 12:19:19.394 +08:00 [INF] Executed endpoint 'WebApplication1.Controllers.WeatherController.GetWeatherXml (WebApplication1)'
+2025-08-17 12:19:19.395 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5237/api/weather/xml/London - 500 null application/json; charset=utf-8 300.4557ms
+2025-08-17 12:21:07.062 +08:00 [INF] Starting Weather API application
+2025-08-17 12:21:07.242 +08:00 [INF] Now listening on: http://localhost:5237
+2025-08-17 12:21:07.248 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-08-17 12:21:07.252 +08:00 [INF] Hosting environment: Development
+2025-08-17 12:21:07.255 +08:00 [INF] Content root path: C:\Àmadeo-task\simplevia\Weather\WeatherAPI\WebApplication1
+2025-08-17 12:21:15.703 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5237/api/weather/health - null null
+2025-08-17 12:21:15.732 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-08-17 12:21:15.736 +08:00 [INF] Executing endpoint 'WebApplication1.Controllers.WeatherController.Health (WebApplication1)'
+2025-08-17 12:21:15.750 +08:00 [INF] Route matched with {action = "Health", controller = "Weather"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Health() on controller WebApplication1.Controllers.WeatherController (WebApplication1).
+2025-08-17 12:21:15.774 +08:00 [INF] Executing ObjectResult, writing value of type 'WebApplication1.Utils.ApiResponse+SuccessResponse`1[[<>f__AnonymousType0`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], WebApplication1, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-08-17 12:21:15.794 +08:00 [INF] Executed action WebApplication1.Controllers.WeatherController.Health (WebApplication1) in 39.2195ms
+2025-08-17 12:21:15.801 +08:00 [INF] Executed endpoint 'WebApplication1.Controllers.WeatherController.Health (WebApplication1)'
+2025-08-17 12:21:15.803 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5237/api/weather/health - 200 null application/json; charset=utf-8 100.5088ms
+2025-08-17 12:21:20.352 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5237/api/weather/xml/London - null null
+2025-08-17 12:21:20.357 +08:00 [INF] Executing endpoint 'WebApplication1.Controllers.WeatherController.GetWeatherXml (WebApplication1)'
+2025-08-17 12:21:20.373 +08:00 [INF] Route matched with {action = "GetWeatherXml", controller = "Weather"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetWeatherXml(System.String) on controller WebApplication1.Controllers.WeatherController (WebApplication1).
+2025-08-17 12:21:20.387 +08:00 [INF] Requesting weather data in XML format for city: London
+2025-08-17 12:21:20.393 +08:00 [INF] Start processing HTTP request GET https://api.openweathermap.org/data/2.5/weather?q=London&mode=xml&appid=bd5e378503939ddaee76f12ad7a97608&units=metric
+2025-08-17 12:21:20.398 +08:00 [INF] Sending HTTP request GET https://api.openweathermap.org/data/2.5/weather?q=London&mode=xml&appid=bd5e378503939ddaee76f12ad7a97608&units=metric
+2025-08-17 12:21:20.893 +08:00 [INF] Received HTTP response headers after 491.9549ms - 200
+2025-08-17 12:21:20.899 +08:00 [INF] End processing HTTP request after 507.3917ms - 200
+2025-08-17 12:21:20.908 +08:00 [ERR] XML deserialization failed for city London. Content: <?xml version="1.0" encoding="UTF-8"?>
+<current><city id="2643743" name="London"><coord lon="-0.1257" lat="51.5085"></coord><country>GB</country><timezone>3600</timezone><sun rise="2025-08-17T04:49:25" set="2025-08-17T19:20:00"></sun></city><temperature value="11.91" min="11.91" max="11.91" unit="celsius"></temperature><feels_like value="11.4" unit="celsius"></feels_like><humidity value="86" unit="%"></humidity><pressure value="1025" unit="hPa"></pressure><wind><speed value="3.15" unit="m/s" name="Light breeze"></speed><gusts value="6.5"></gusts><direction value="56" code="NE" name="NorthEast"></direction></wind><clouds value="0" name="clear sky"></clouds><visibility value="10000"></visibility><precipitation mode="no"></precipitation><weather number="800" value="clear sky" icon="01n"></weather><lastupdate value="2025-08-17T04:19:12"></lastupdate></current>
+System.InvalidOperationException: There was an error reflecting type 'WebApplication1.Models.WeatherXmlResponse'.
+ ---> System.InvalidOperationException: There was an error reflecting property 'City'.
+ ---> System.InvalidOperationException: There was an error reflecting type 'WebApplication1.Models.City'.
+ ---> System.InvalidOperationException: There was an error reflecting property 'Id'.
+ ---> System.InvalidOperationException: Cannot serialize member 'Id' of type System.Nullable`1[System.Int32]. XmlAttribute/XmlText cannot be used to encode complex types.
+   at System.Xml.Serialization.XmlReflectionImporter.ImportAccessorMapping(MemberMapping accessor, FieldModel model, XmlAttributes a, String ns, Type choiceIdentifierType, Boolean rpc, Boolean openModel, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportFieldMapping(StructModel parent, FieldModel model, XmlAttributes a, String ns, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.InitializeStructMembers(StructMapping mapping, StructModel model, Boolean openModel, String typeName, RecursionLimiter limiter)
+   --- End of inner exception stack trace ---
+   at System.Xml.Serialization.XmlReflectionImporter.InitializeStructMembers(StructMapping mapping, StructModel model, Boolean openModel, String typeName, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportStructLikeMapping(StructModel model, String ns, Boolean openModel, XmlAttributes a, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportTypeMapping(TypeModel model, String ns, ImportContext context, String dataType, XmlAttributes a, Boolean repeats, Boolean openModel, RecursionLimiter limiter)
+   --- End of inner exception stack trace ---
+   at System.Xml.Serialization.XmlReflectionImporter.ImportTypeMapping(TypeModel model, String ns, ImportContext context, String dataType, XmlAttributes a, Boolean repeats, Boolean openModel, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportAccessorMapping(MemberMapping accessor, FieldModel model, XmlAttributes a, String ns, Type choiceIdentifierType, Boolean rpc, Boolean openModel, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportFieldMapping(StructModel parent, FieldModel model, XmlAttributes a, String ns, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.InitializeStructMembers(StructMapping mapping, StructModel model, Boolean openModel, String typeName, RecursionLimiter limiter)
+   --- End of inner exception stack trace ---
+   at System.Xml.Serialization.XmlReflectionImporter.InitializeStructMembers(StructMapping mapping, StructModel model, Boolean openModel, String typeName, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportStructLikeMapping(StructModel model, String ns, Boolean openModel, XmlAttributes a, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportTypeMapping(TypeModel model, String ns, ImportContext context, String dataType, XmlAttributes a, Boolean repeats, Boolean openModel, RecursionLimiter limiter)
+   --- End of inner exception stack trace ---
+   at System.Xml.Serialization.XmlReflectionImporter.ImportTypeMapping(TypeModel model, String ns, ImportContext context, String dataType, XmlAttributes a, Boolean repeats, Boolean openModel, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportElement(TypeModel model, XmlRootAttribute root, String defaultNamespace, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportTypeMapping(Type type, XmlRootAttribute root, String defaultNamespace)
+   at System.Xml.Serialization.XmlSerializer..ctor(Type type, String defaultNamespace)
+   at WebApplication1.Services.WeatherService.GetWeatherXmlAsync(String cityName) in C:\Àmadeo-task\simplevia\Weather\WeatherAPI\WebApplication1\Services\WeatherService.cs:line 85
+2025-08-17 12:21:20.957 +08:00 [ERR] Error fetching XML weather data for city: London
+System.InvalidOperationException: Failed to parse XML response: There was an error reflecting type 'WebApplication1.Models.WeatherXmlResponse'.
+   at WebApplication1.Services.WeatherService.GetWeatherXmlAsync(String cityName) in C:\Àmadeo-task\simplevia\Weather\WeatherAPI\WebApplication1\Services\WeatherService.cs:line 101
+2025-08-17 12:21:20.959 +08:00 [ERR] Unexpected error occurred while fetching weather data for city: London
+System.InvalidOperationException: Failed to parse XML response: There was an error reflecting type 'WebApplication1.Models.WeatherXmlResponse'.
+   at WebApplication1.Services.WeatherService.GetWeatherXmlAsync(String cityName) in C:\Àmadeo-task\simplevia\Weather\WeatherAPI\WebApplication1\Services\WeatherService.cs:line 101
+   at WebApplication1.Controllers.WeatherController.GetWeatherXml(String cityName) in C:\Àmadeo-task\simplevia\Weather\WeatherAPI\WebApplication1\Controllers\WeatherController.cs:line 68
+2025-08-17 12:21:20.976 +08:00 [INF] Executing ObjectResult, writing value of type 'WebApplication1.Utils.ApiResponse+ErrorResponse'.
+2025-08-17 12:21:20.983 +08:00 [INF] Executed action WebApplication1.Controllers.WeatherController.GetWeatherXml (WebApplication1) in 607.8773ms
+2025-08-17 12:21:20.985 +08:00 [INF] Executed endpoint 'WebApplication1.Controllers.WeatherController.GetWeatherXml (WebApplication1)'
+2025-08-17 12:21:20.987 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5237/api/weather/xml/London - 500 null application/json; charset=utf-8 634.951ms
+2025-08-17 12:28:54.933 +08:00 [INF] Starting Weather API application
+2025-08-17 12:28:55.052 +08:00 [INF] Now listening on: http://localhost:5237
+2025-08-17 12:28:55.055 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-08-17 12:28:55.057 +08:00 [INF] Hosting environment: Development
+2025-08-17 12:28:55.057 +08:00 [INF] Content root path: C:\Àmadeo-task\simplevia\Weather\WeatherAPI\WebApplication1
+2025-08-17 12:29:08.992 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5237/api/weather/xml/London - null null
+2025-08-17 12:29:09.016 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-08-17 12:29:09.019 +08:00 [INF] Executing endpoint 'WebApplication1.Controllers.WeatherController.GetWeatherXml (WebApplication1)'
+2025-08-17 12:29:09.035 +08:00 [INF] Route matched with {action = "GetWeatherXml", controller = "Weather"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetWeatherXml(System.String) on controller WebApplication1.Controllers.WeatherController (WebApplication1).
+2025-08-17 12:29:09.053 +08:00 [INF] Requesting weather data in XML format for city: London
+2025-08-17 12:29:09.061 +08:00 [INF] Start processing HTTP request GET https://api.openweathermap.org/data/2.5/weather?q=London&mode=xml&appid=bd5e378503939ddaee76f12ad7a97608&units=metric
+2025-08-17 12:29:09.063 +08:00 [INF] Sending HTTP request GET https://api.openweathermap.org/data/2.5/weather?q=London&mode=xml&appid=bd5e378503939ddaee76f12ad7a97608&units=metric
+2025-08-17 12:29:09.509 +08:00 [INF] Received HTTP response headers after 440.3443ms - 200
+2025-08-17 12:29:09.515 +08:00 [INF] End processing HTTP request after 455.6116ms - 200
+2025-08-17 12:29:09.529 +08:00 [ERR] XML deserialization failed for city London. Content: <?xml version="1.0" encoding="UTF-8"?>
+<current><city id="2643743" name="London"><coord lon="-0.1257" lat="51.5085"></coord><country>GB</country><timezone>3600</timezone><sun rise="2025-08-17T04:49:25" set="2025-08-17T19:20:00"></sun></city><temperature value="11.91" min="11.91" max="11.91" unit="celsius"></temperature><feels_like value="11.4" unit="celsius"></feels_like><humidity value="86" unit="%"></humidity><pressure value="1025" unit="hPa"></pressure><wind><speed value="3.15" unit="m/s" name="Light breeze"></speed><gusts value="6.5"></gusts><direction value="56" code="NE" name="NorthEast"></direction></wind><clouds value="0" name="clear sky"></clouds><visibility value="10000"></visibility><precipitation mode="no"></precipitation><weather number="800" value="clear sky" icon="01n"></weather><lastupdate value="2025-08-17T04:19:12"></lastupdate></current>
+System.InvalidOperationException: There was an error reflecting type 'WebApplication1.Models.WeatherXmlResponse'.
+ ---> System.InvalidOperationException: There was an error reflecting property 'City'.
+ ---> System.InvalidOperationException: There was an error reflecting type 'WebApplication1.Models.CityXml'.
+ ---> System.InvalidOperationException: There was an error reflecting property 'Id'.
+ ---> System.InvalidOperationException: Cannot serialize member 'Id' of type System.Nullable`1[System.Int32]. XmlAttribute/XmlText cannot be used to encode complex types.
+   at System.Xml.Serialization.XmlReflectionImporter.ImportAccessorMapping(MemberMapping accessor, FieldModel model, XmlAttributes a, String ns, Type choiceIdentifierType, Boolean rpc, Boolean openModel, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportFieldMapping(StructModel parent, FieldModel model, XmlAttributes a, String ns, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.InitializeStructMembers(StructMapping mapping, StructModel model, Boolean openModel, String typeName, RecursionLimiter limiter)
+   --- End of inner exception stack trace ---
+   at System.Xml.Serialization.XmlReflectionImporter.InitializeStructMembers(StructMapping mapping, StructModel model, Boolean openModel, String typeName, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportStructLikeMapping(StructModel model, String ns, Boolean openModel, XmlAttributes a, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportTypeMapping(TypeModel model, String ns, ImportContext context, String dataType, XmlAttributes a, Boolean repeats, Boolean openModel, RecursionLimiter limiter)
+   --- End of inner exception stack trace ---
+   at System.Xml.Serialization.XmlReflectionImporter.ImportTypeMapping(TypeModel model, String ns, ImportContext context, String dataType, XmlAttributes a, Boolean repeats, Boolean openModel, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportAccessorMapping(MemberMapping accessor, FieldModel model, XmlAttributes a, String ns, Type choiceIdentifierType, Boolean rpc, Boolean openModel, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportFieldMapping(StructModel parent, FieldModel model, XmlAttributes a, String ns, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.InitializeStructMembers(StructMapping mapping, StructModel model, Boolean openModel, String typeName, RecursionLimiter limiter)
+   --- End of inner exception stack trace ---
+   at System.Xml.Serialization.XmlReflectionImporter.InitializeStructMembers(StructMapping mapping, StructModel model, Boolean openModel, String typeName, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportStructLikeMapping(StructModel model, String ns, Boolean openModel, XmlAttributes a, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportTypeMapping(TypeModel model, String ns, ImportContext context, String dataType, XmlAttributes a, Boolean repeats, Boolean openModel, RecursionLimiter limiter)
+   --- End of inner exception stack trace ---
+   at System.Xml.Serialization.XmlReflectionImporter.ImportTypeMapping(TypeModel model, String ns, ImportContext context, String dataType, XmlAttributes a, Boolean repeats, Boolean openModel, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportElement(TypeModel model, XmlRootAttribute root, String defaultNamespace, RecursionLimiter limiter)
+   at System.Xml.Serialization.XmlReflectionImporter.ImportTypeMapping(Type type, XmlRootAttribute root, String defaultNamespace)
+   at System.Xml.Serialization.XmlSerializer..ctor(Type type, String defaultNamespace)
+   at WebApplication1.Services.WeatherService.GetWeatherXmlAsync(String cityName) in C:\Àmadeo-task\simplevia\Weather\WeatherAPI\WebApplication1\Services\WeatherService.cs:line 85
+2025-08-17 12:29:09.580 +08:00 [ERR] Error fetching XML weather data for city: London
+System.InvalidOperationException: Failed to parse XML response: There was an error reflecting type 'WebApplication1.Models.WeatherXmlResponse'.
+   at WebApplication1.Services.WeatherService.GetWeatherXmlAsync(String cityName) in C:\Àmadeo-task\simplevia\Weather\WeatherAPI\WebApplication1\Services\WeatherService.cs:line 101
+2025-08-17 12:29:09.582 +08:00 [ERR] Unexpected error occurred while fetching weather data for city: London
+System.InvalidOperationException: Failed to parse XML response: There was an error reflecting type 'WebApplication1.Models.WeatherXmlResponse'.
+   at WebApplication1.Services.WeatherService.GetWeatherXmlAsync(String cityName) in C:\Àmadeo-task\simplevia\Weather\WeatherAPI\WebApplication1\Services\WeatherService.cs:line 101
+   at WebApplication1.Controllers.WeatherController.GetWeatherXml(String cityName) in C:\Àmadeo-task\simplevia\Weather\WeatherAPI\WebApplication1\Controllers\WeatherController.cs:line 68
+2025-08-17 12:29:09.603 +08:00 [INF] Executing ObjectResult, writing value of type 'WebApplication1.Utils.ApiResponse+ErrorResponse'.
+2025-08-17 12:29:09.618 +08:00 [INF] Executed action WebApplication1.Controllers.WeatherController.GetWeatherXml (WebApplication1) in 576.6369ms
+2025-08-17 12:29:09.623 +08:00 [INF] Executed endpoint 'WebApplication1.Controllers.WeatherController.GetWeatherXml (WebApplication1)'
+2025-08-17 12:29:09.627 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5237/api/weather/xml/London - 500 null application/json; charset=utf-8 635.9246ms
+2025-08-17 12:30:59.200 +08:00 [INF] Starting Weather API application
+2025-08-17 12:30:59.316 +08:00 [INF] Now listening on: http://localhost:5237
+2025-08-17 12:30:59.320 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-08-17 12:30:59.321 +08:00 [INF] Hosting environment: Development
+2025-08-17 12:30:59.321 +08:00 [INF] Content root path: C:\Àmadeo-task\simplevia\Weather\WeatherAPI\WebApplication1

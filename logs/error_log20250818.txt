@@ -1,0 +1,5 @@
+2025-08-18 07:25:30.722 +08:00 [ERR] Exception details: Type=WebApplication1.Utils.ApiException, Message=API rate limit exceeded, StackTrace=   at WebApplication1.Services.WeatherService.ValidateHttpResponseAsync(HttpResponseMessage response, String cityName) in C:\Àmadeo-task\simplevia\Weather\WeatherAPI\WebApplication1\Services\WeatherService.cs:line 142
+   at WebApplication1.Services.WeatherService.GetWeatherJsonAsync(String cityName) in C:\Àmadeo-task\simplevia\Weather\WeatherAPI\WebApplication1\Services\WeatherService.cs:line 43
+   at WebApplication1.Controllers.WeatherController.GetWeatherJson(String cityName) in C:\Àmadeo-task\simplevia\Weather\WeatherAPI\WebApplication1\Controllers\WeatherController.cs:line 36, Source=WebApplication1
+2025-08-18 07:25:30.763 +08:00 [ERR] Request URL: http://localhost:5237/api/Weather/json/london
+2025-08-18 07:25:30.768 +08:00 [ERR] Error response sent - StatusCode: 429, Error: API rate limit exceeded
