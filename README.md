@@ -13,11 +13,11 @@ Update `appsettings.json`:
     "BaseUrl": "https://api.openweathermap.org/data/2.5/weather"
   }
 }
-
+```
 ### 3. Run the Application:
 
 
-```
+``` json
 dotnet restore
 dotnet build
 dotnet run
