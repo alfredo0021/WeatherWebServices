@@ -12,20 +12,18 @@ Update `appsettings.json`:
     "ApiKey": "YOUR_API_KEY",
     "BaseUrl": "https://api.openweathermap.org/data/2.5/weather"
   }
-} ```
+}
 
-###3. Run the Application:
+### 3. Run the Application:
 
 
 ```
 dotnet restore
-
 dotnet build
-
 dotnet run
-```
 
-##The application will be available at:
+
+## The application will be available at:
 
 HTTP → http://localhost:5237/swagger/index.html
 
