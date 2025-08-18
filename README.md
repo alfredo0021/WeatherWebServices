@@ -19,7 +19,9 @@ Update `appsettings.json`:
 
 ```json
 dotnet restore
+
 dotnet build
+
 dotnet run
 ```
 
