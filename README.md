@@ -22,7 +22,7 @@ Update `appsettings.json`:
 dotnet restore
 dotnet build
 dotnet run
-
+```
 
 
 ## The application will be available at:
