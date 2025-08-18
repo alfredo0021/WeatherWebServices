@@ -17,13 +17,13 @@ Update `appsettings.json`:
 ### 3. Run the Application:
 
 
-```json
+
+```bash
 dotnet restore
-
 dotnet build
-
 dotnet run
-```
+
+
 
 ## The application will be available at:
 
