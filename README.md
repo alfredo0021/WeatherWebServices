@@ -15,11 +15,14 @@ Update `appsettings.json`:
 }
 
 3. Run the Application
+
+
 ```
 dotnet restore
 dotnet build
 dotnet run
-``````
+
+
 The application will be available at:
 
 HTTP → http://localhost:5237/swagger/index.html
